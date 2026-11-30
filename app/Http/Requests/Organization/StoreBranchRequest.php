@@ -1,0 +1,36 @@
+<?php
+
+namespace App\Http\Requests\Organization;
+
+use App\Domain\Company\Models\Company;
+use Illuminate\Foundation\Http\FormRequest;
+use Illuminate\Validation\Rule;
+
+class StoreBranchRequest extends FormRequest
+{
+    public function authorize(): bool
+    {
+        return $this->user() !== null;
+    }
+
+    public function rules(): array
+    {
+        /** @var Company $company */
+        $company = $this->route('company');
+
+        return [
+            'name' => ['required', 'string', 'max:255'],
+            'code' => ['required', 'string', 'max:50', Rule::unique('branches', 'code')->where('company_id', $company->id)],
+            'status' => ['sometimes', 'string', Rule::in(['active', 'inactive'])],
+            'address_line1' => ['sometimes', 'nullable', 'string', 'max:255'],
+            'address_line2' => ['sometimes', 'nullable', 'string', 'max:255'],
+            'city' => ['sometimes', 'nullable', 'string', 'max:120'],
+            'state' => ['sometimes', 'nullable', 'string', 'max:120'],
+            'country' => ['sometimes', 'nullable', 'string', 'max:120'],
+            'postal_code' => ['sometimes', 'nullable', 'string', 'max:20'],
+            'geofence_latitude' => ['sometimes', 'nullable', 'numeric', 'between:-90,90', 'required_with:geofence_longitude'],
+            'geofence_longitude' => ['sometimes', 'nullable', 'numeric', 'between:-180,180', 'required_with:geofence_latitude'],
+            'geofence_radius_meters' => ['sometimes', 'integer', 'between:10,2000'],
+        ];
+    }
+}

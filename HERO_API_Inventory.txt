@@ -1,0 +1,2166 @@
+﻿
+Warning: Module "mysqli" is already loaded in Unknown on line 0
+
+  POST            api/attendance/device-ingest Api\Attendance\AttendanceDeviceIngestController@store
+                  ظçé Illuminate\Routing\Middleware\ThrottleRequests:240,1
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\AuthenticateAttendanceDevice
+  GET|HEAD        api/companies ...................... companies.index ظ║ Api\CompanyController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  POST            api/companies ...................... companies.store ظ║ Api\CompanyController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  GET|HEAD        api/companies/{company:}/branches companies.branches.index ظ║ Api\BranchController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company:}/branches companies.branches.store ظ║ Api\BranchController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/branches/{branch:} companies.branches.show ظ║ Api\BranchController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT|PATCH       api/companies/{company:}/branches/{branch:} companies.branches.update ظ║ Api\BranchController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company:}/branches/{branch:} companies.branches.destroy ظ║ Api\BranchController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/departments companies.departments.index ظ║ Api\DepartmentController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company:}/departments companies.departments.store ظ║ Api\DepartmentController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/departments/{department:} companies.departments.show ظ║ Api\DepartmentController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT|PATCH       api/companies/{company:}/departments/{department:} companies.departments.update ظ║ Api\DepartmentController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company:}/departments/{department:} companies.departments.destroy ظ║ Api\DepartmentController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/jobs ..... companies.jobs.index ظ║ Api\JobController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company:}/jobs ..... companies.jobs.store ظ║ Api\JobController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/jobs/{job:} companies.jobs.show ظ║ Api\JobController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT|PATCH       api/companies/{company:}/jobs/{job:} companies.jobs.update ظ║ Api\JobController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company:}/jobs/{job:} companies.jobs.destroy ظ║ Api\JobController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/roles .. companies.roles.index ظ║ Api\RoleController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company:}/roles .. companies.roles.store ظ║ Api\RoleController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/roles/{role:} companies.roles.show ظ║ Api\RoleController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT|PATCH       api/companies/{company:}/roles/{role:} companies.roles.update ظ║ Api\RoleController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company:}/roles/{role:} companies.roles.destroy ظ║ Api\RoleController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/sections companies.sections.index ظ║ Api\SectionController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company:}/sections companies.sections.store ظ║ Api\SectionController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/sections/{section:} companies.sections.show ظ║ Api\SectionController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT|PATCH       api/companies/{company:}/sections/{section:} companies.sections.update ظ║ Api\SectionController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company:}/sections/{section:} companies.sections.destroy ظ║ Api\SectionController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/units .. companies.units.index ظ║ Api\UnitController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company:}/units .. companies.units.store ظ║ Api\UnitController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/units/{unit:} companies.units.show ظ║ Api\UnitController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT|PATCH       api/companies/{company:}/units/{unit:} companies.units.update ظ║ Api\UnitController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company:}/units/{unit:} companies.units.destroy ظ║ Api\UnitController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/workflow-definitions companies.workflow-definitions.index ظ║ Api\WorkflowDefinitionController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company:}/workflow-definitions companies.workflow-definitions.store ظ║ Api\WorkflowDefinitionController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/workflow-definitions/{workflowDefinition:} companies.workflow-definitions.show ظ║ Api\WorkflowDefinitionController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT|PATCH       api/companies/{company:}/workflow-definitions/{workflowDefinition:} companies.workflow-definitions.update ظ║ Api\WorkflowDefinitionController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company:}/workflow-definitions/{workflowDefinition:} companies.workflow-definitions.destroy ظ║ Api\WorkflowDefinitionController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/workflow-instances companies.workflow-instances.index ظ║ Api\WorkflowInstanceController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company:}/workflow-instances/{workflowInstance:} companies.workflow-instances.show ظ║ Api\WorkflowInstanceController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company} .............. companies.show ظ║ Api\CompanyController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  PUT|PATCH       api/companies/{company} .......... companies.update ظ║ Api\CompanyController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  GET|HEAD        api/companies/{company}/announcements Api\SelfService\AnnouncementController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/announcements Api\SelfService\AnnouncementController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/announcements/{announcement} Api\SelfService\AnnouncementController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attachments ........ Api\RequestAttachmentController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/attachments/{attachment}/download Api\RequestAttachmentController@download
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attendance-corrections/{correctionRequest}/apply Api\AttendanceCorrectionRequestController@apply
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attendance-corrections/{correctionRequest}/approve Api\AttendanceCorrectionRequestController@approve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attendance-corrections/{correctionRequest}/reject Api\AttendanceCorrectionRequestController@reject
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/attendance-daily-results Api\AttendanceDailyResultController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/attendance-devices .. Api\AttendanceDeviceController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attendance-devices .. Api\AttendanceDeviceController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/attendance-devices/{device} Api\AttendanceDeviceController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PATCH           api/companies/{company}/attendance-devices/{device} Api\AttendanceDeviceController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company}/attendance-devices/{device} Api\AttendanceDeviceController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attendance-devices/{device}/ingest-token Api\Attendance\AttendanceDeviceIngestTokenController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attendance-devices/{device}/sync Api\AttendanceDeviceController@sync
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/attendance-exceptions Api\AttendanceExceptionController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attendance-exceptions/{exception}/resolve Api\AttendanceExceptionController@resolve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/attendance-print-jobs Api\Attendance\AttendancePrintJobController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/attendance-print-jobs/{printJob} Api\Attendance\AttendancePrintJobController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attendance-print-jobs/{printJob}/cancel Api\Attendance\AttendancePrintJobController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attendance-print-jobs/{printJob}/retry Api\Attendance\AttendancePrintJobController@retry
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/attendance-printers Api\Attendance\AttendancePrinterController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attendance-printers Api\Attendance\AttendancePrinterController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/attendance-printers/{printer} Api\Attendance\AttendancePrinterController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PATCH           api/companies/{company}/attendance-printers/{printer} Api\Attendance\AttendancePrinterController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company}/attendance-printers/{printer} Api\Attendance\AttendancePrinterController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/attendance-raw-movements Api\AttendanceRawMovementController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/attendance-raw-movements Api\AttendanceRawMovementController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/clearance-item-definitions Api\TerminationConfigController@definitions
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/clearance-item-definitions Api\TerminationConfigController@storeDefinition
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/clearance-item-definitions/{id} Api\TerminationConfigController@updateDefinition
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/clearance-items/{itemId}/resolve Api\ClearanceItemController@resolve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/clearance-items/{itemId}/responsible Api\ClearanceItemController@assign
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/contracts ................... Api\ContractController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/contracts ................... Api\ContractController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/contracts/expire-due .... Api\ContractController@expireDue
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/contracts/{contract} ......... Api\ContractController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PATCH           api/companies/{company}/contracts/{contract} ....... Api\ContractController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/contracts/{contract}/expire Api\ContractController@expire
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/contracts/{contract}/replace Api\ContractController@replace
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/dashboard ......... Api\Reporting\DashboardController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/document-types .......... Api\DocumentTypeController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/document-types .......... Api\DocumentTypeController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/document-types/{documentType} Api\DocumentTypeController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/employee-documents .. Api\EmployeeDocumentController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/employee-documents .. Api\EmployeeDocumentController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/employee-documents/expire-due Api\EmployeeDocumentController@expireDue
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/employee-documents/{employeeDocument} Api\EmployeeDocumentController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PATCH           api/companies/{company}/employee-documents/{employeeDocument} Api\EmployeeDocumentController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/employee-documents/{employeeDocument}/expire Api\EmployeeDocumentController@expire
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/employee-documents/{employeeDocument}/replace Api\EmployeeDocumentController@replace
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/employees ................... Api\EmployeeController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/employees ................... Api\EmployeeController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/employees/{employee} ......... Api\EmployeeController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PATCH           api/companies/{company}/employees/{employee} ....... Api\EmployeeController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/employees/{employee}/attendance-corrections Api\AttendanceCorrectionRequestController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/employees/{employee}/attendance-corrections Api\AttendanceCorrectionRequestController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/employees/{employee}/attendance-daily-results/calculate Api\AttendanceDailyResultController@calculate
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/employees/{employee}/organization-as-of Api\EmployeeOrganizationAsOfController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/employees/{employee}/organization-history Api\EmployeeOrganizationHistoryController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/employees/{employee}/probation Api\ProbationController@start
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/employees/{employee}/salary-history Api\SalaryChangeRequestController@history
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/employees/{employee}/schedule-assignments Api\EmployeeScheduleAssignmentController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/employees/{employee}/schedule-assignments Api\EmployeeScheduleAssignmentController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/employees/{employee}/transfer Api\EmployeeController@transfer
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/exchange-rates .......... Api\ExchangeRateController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/exchange-rates .......... Api\ExchangeRateController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/financial-request-types Api\FinancialRequestTypeController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/financial-request-types Api\FinancialRequestTypeController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/financial-request-types/{financialRequestType} Api\FinancialRequestTypeController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/financial-requests .. Api\FinancialRequestController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/financial-requests .. Api\FinancialRequestController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/financial-requests/{financialRequest} Api\FinancialRequestController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/financial-requests/{financialRequest}/approve Api\FinancialRequestController@approve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/financial-requests/{financialRequest}/cancel Api\FinancialRequestController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/financial-requests/{financialRequest}/create-repayment-plan Api\FinancialRequestController@createRepaymentPlan
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/financial-requests/{financialRequest}/disburse Api\FinancialRequestController@disburse
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/financial-requests/{financialRequest}/forward-for-approval Api\FinancialRequestController@forwardForApproval
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/financial-requests/{financialRequest}/mark-pending-disbursement Api\FinancialRequestController@markPendingDisbursement
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/financial-requests/{financialRequest}/reject Api\FinancialRequestController@reject
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/financial-requests/{financialRequest}/review Api\FinancialRequestController@review
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/financial-requests/{financialRequest}/submit Api\FinancialRequestController@submit
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/holidays ..................... Api\HolidayController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/holidays ..................... Api\HolidayController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company}/holidays/{holiday} ......... Api\HolidayController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/leave-balance-accounts Api\LeaveBalanceAccountController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/leave-balance-accounts/adjust Api\LeaveBalanceAccountController@adjust
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/leave-balance-accounts/{account} Api\LeaveBalanceAccountController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/leave-balance-accounts/{account}/entries Api\LeaveBalanceAccountController@entries
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/leave-conflicts ........ Api\LeaveConflictController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/leave-conflicts/{conflict}/resolve Api\LeaveConflictController@resolve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/leave-requests .......... Api\LeaveRequestController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/leave-requests .......... Api\LeaveRequestController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/leave-requests/{leaveRequest} Api\LeaveRequestController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/leave-requests/{leaveRequest}/approve Api\LeaveRequestController@approve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/leave-requests/{leaveRequest}/cancel Api\LeaveRequestController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/leave-requests/{leaveRequest}/reject Api\LeaveRequestController@reject
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/leave-requests/{leaveRequest}/resubmit Api\LeaveRequestController@resubmit
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/leave-requests/{leaveRequest}/return Api\LeaveRequestController@returnRequest
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/leave-types leave-types.index ظ║ Api\LeaveTypeController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/leave-types leave-types.store ظ║ Api\LeaveTypeController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/leave-types/{leaveType} leave-types.show ظ║ Api\LeaveTypeController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT|PATCH       api/companies/{company}/leave-types/{leaveType} leave-types.update ظ║ Api\LeaveTypeController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company}/leave-types/{leaveType} leave-types.destroy ظ║ Api\LeaveTypeController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/liabilities ................ Api\LiabilityController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/liabilities/{liability} ..... Api\LiabilityController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/lifecycle-settings ... Api\LifecycleSettingController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/lifecycle-settings . Api\LifecycleSettingController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/overtime-assignments Api\OvertimeAssignmentController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/overtime-assignments Api\OvertimeAssignmentController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/overtime-assignments/{overtimeAssignment} Api\OvertimeAssignmentController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/overtime-assignments/{overtimeAssignment}/approve Api\OvertimeAssignmentController@approve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/overtime-assignments/{overtimeAssignment}/calculate Api\OvertimeResultController@calculate
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/overtime-assignments/{overtimeAssignment}/cancel Api\OvertimeAssignmentController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/overtime-assignments/{overtimeAssignment}/reject Api\OvertimeAssignmentController@reject
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/overtime-assignments/{overtimeAssignment}/return Api\OvertimeAssignmentController@return
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/overtime-assignments/{overtimeAssignment}/submit Api\OvertimeAssignmentController@submit
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/overtime-results ...... Api\OvertimeResultController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/overtime-results/{overtimeResult} Api\OvertimeResultController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/overtime-results/{overtimeResult}/approve-hours Api\OvertimeResultController@approveHours
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/overtime-results/{overtimeResult}/reject-hours Api\OvertimeResultController@rejectHours
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/overtime-rule ............ Api\OvertimeRuleController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/overtime-rule .......... Api\OvertimeRuleController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/payroll-components .. Api\PayrollComponentController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/payroll-components .. Api\PayrollComponentController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/payroll-components/{payrollComponent} Api\PayrollComponentController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/payroll-components/{payrollComponent} Api\PayrollComponentController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/payroll-components/{payrollComponent}/deactivate Api\PayrollComponentController@deactivate
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/payroll-employee-records/{payrollEmployeeRecord} Api\PayrollEmployeeRecordController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/payroll-employee-records/{payrollEmployeeRecord}/manual-adjustments Api\PayrollManualAdjustmentController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/payroll-employee-records/{payrollEmployeeRecord}/manual-adjustments Api\PayrollManualAdjustmentController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/payroll-employee-records/{payrollEmployeeRecord}/payslip Api\PayrollEmployeeRecordController@payslip
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/payroll-periods ........ Api\PayrollPeriodController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/payroll-periods ........ Api\PayrollPeriodController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/payroll-periods/{payrollPeriod} Api\PayrollPeriodController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/payroll-periods/{payrollPeriod}/approve Api\PayrollPeriodController@approve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/payroll-periods/{payrollPeriod}/calculate Api\PayrollPeriodController@calculate
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/payroll-periods/{payrollPeriod}/close Api\PayrollPeriodController@close
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/payroll-periods/{payrollPeriod}/records Api\PayrollPeriodController@records
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/payroll-periods/{payrollPeriod}/reopen Api\PayrollPeriodController@reopen
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/payroll-periods/{payrollPeriod}/submit Api\PayrollPeriodController@submit
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/payroll-settings ....... Api\PayrollSettingController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/payroll-settings ..... Api\PayrollSettingController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/performance-evaluations Api\PerformanceEvaluationController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/performance-evaluations Api\PerformanceEvaluationController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/performance-evaluations/{evaluation} Api\PerformanceEvaluationController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/performance-evaluations/{evaluation}/resubmit Api\PerformanceEvaluationController@resubmit
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/performance-evaluations/{evaluation}/{step} Api\PerformanceEvaluationController@step
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/performance-templates Api\PerformanceTemplateController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/performance-templates Api\PerformanceTemplateController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/performance-templates/{template} Api\PerformanceTemplateController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PATCH           api/companies/{company}/performance-templates/{template} Api\PerformanceTemplateController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/probations ................. Api\ProbationController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/probations/{probation} ...... Api\ProbationController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/probations/{probation}/confirm Api\ProbationController@confirm
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/probations/{probation}/terminate Api\ProbationController@terminate
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/promotions ................. Api\PromotionController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/promotions ................. Api\PromotionController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/promotions/{id} ............. Api\PromotionController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/promotions/{id}/approve .. Api\PromotionController@approve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/promotions/{id}/cancel .... Api\PromotionController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/promotions/{id}/execute .. Api\PromotionController@execute
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/promotions/{id}/reject .... Api\PromotionController@reject
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/promotions/{id}/submit .... Api\PromotionController@submit
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/repayment-plans/{repaymentPlan} Api\RepaymentPlanController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/repayment-plans/{repaymentPlan}/adjust Api\RepaymentPlanController@adjust
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/reports ............. Api\Reporting\ReportController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/reports/{report} reports.show ظ║ Api\Reporting\ReportController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/reports/{report}/export reports.export ظ║ Api\Reporting\ReportController@export
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/retroactive-adjustments Api\RetroactiveAdjustmentController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/retroactive-adjustments Api\RetroactiveAdjustmentController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/retroactive-adjustments/{retroactiveAdjustment} Api\RetroactiveAdjustmentController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/retroactive-adjustments/{retroactiveAdjustment}/apply Api\RetroactiveAdjustmentController@apply
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/retroactive-adjustments/{retroactiveAdjustment}/assign Api\RetroactiveAdjustmentController@assign
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PATCH           api/companies/{company}/roles/{role}/permissions Api\RoleController@syncPermissions
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/salary-change-requests Api\SalaryChangeRequestController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/salary-change-requests Api\SalaryChangeRequestController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/salary-change-requests/{id} Api\SalaryChangeRequestController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/salary-change-requests/{id}/approve Api\SalaryChangeRequestController@approve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/salary-change-requests/{id}/cancel Api\SalaryChangeRequestController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/salary-change-requests/{id}/execute Api\SalaryChangeRequestController@execute
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/salary-change-requests/{id}/reject Api\SalaryChangeRequestController@reject
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/salary-change-requests/{id}/submit Api\SalaryChangeRequestController@submit
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/search .............. Api\Reporting\SearchController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/service-catalog-items Api\SelfService\HrServiceAdminController@catalogIndex
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/service-catalog-items Api\SelfService\HrServiceAdminController@catalogStore
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PATCH           api/companies/{company}/service-catalog-items/{item} Api\SelfService\HrServiceAdminController@catalogUpdate
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/service-requests Api\SelfService\HrServiceAdminController@requestIndex
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/service-requests/{serviceRequest} Api\SelfService\HrServiceAdminController@requestShow
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/service-requests/{serviceRequest}/approve Api\SelfService\HrServiceAdminController@approve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/service-requests/{serviceRequest}/complete Api\SelfService\HrServiceAdminController@complete
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/service-requests/{serviceRequest}/reject Api\SelfService\HrServiceAdminController@reject
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/service-requests/{serviceRequest}/return Api\SelfService\HrServiceAdminController@returnForChanges
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/service-requests/{serviceRequest}/start-review Api\SelfService\HrServiceAdminController@startReview
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/settings ............... Api\CompanySettingController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PATCH           api/companies/{company}/settings ............. Api\CompanySettingController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/shifts ......................... Api\ShiftController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/shifts ......................... Api\ShiftController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/shifts/{shift} .................. Api\ShiftController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PATCH           api/companies/{company}/shifts/{shift} ................ Api\ShiftController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company}/shifts/{shift} ............... Api\ShiftController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/termination-leave-types Api\TerminationConfigController@leaveTypes
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/termination-leave-types Api\TerminationConfigController@syncLeaveTypes
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/termination-liability-categories Api\TerminationConfigController@liabilityCategories
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/termination-liability-categories Api\TerminationConfigController@syncLiabilityCategories
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/termination-open-request-conflicts/{conflictId}/resolve Api\TerminationCaseController@resolveConflict
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/termination-reasons Api\TerminationConfigController@reasons
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/termination-reasons Api\TerminationConfigController@storeReason
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/termination-reasons/{id} Api\TerminationConfigController@updateReason
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/termination-settings Api\TerminationConfigController@showSettings
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/termination-settings Api\TerminationConfigController@updateSettings
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/terminations ......... Api\TerminationCaseController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations ......... Api\TerminationCaseController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/terminations/{caseId}/clearance-items Api\ClearanceItemController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/terminations/{caseId}/settlement Api\FinalSettlementController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{caseId}/settlement/calculate Api\FinalSettlementController@calculate
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/terminations/{caseId}/settlement/entitlements Api\SettlementEntitlementController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PUT             api/companies/{company}/terminations/{caseId}/settlement/entitlements/{code} Api\SettlementEntitlementController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{caseId}/settlement/finance-approve Api\FinalSettlementController@financeApprove
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/terminations/{caseId}/settlement/history Api\FinalSettlementController@history
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{caseId}/settlement/hr-approve Api\FinalSettlementController@hrApprove
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{caseId}/settlement/management-approve Api\FinalSettlementController@managementApprove
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{caseId}/settlement/pay Api\FinalSettlementController@pay
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{caseId}/settlement/reject Api\FinalSettlementController@reject
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{caseId}/settlement/return Api\FinalSettlementController@returnForRecalculation
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{caseId}/settlement/submit-for-review Api\FinalSettlementController@submitForReview
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/terminations/{id} ..... Api\TerminationCaseController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{id}/cancel Api\TerminationCaseController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{id}/close Api\TerminationCaseController@close
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{id}/complete-clearance Api\TerminationCaseController@completeClearance
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/terminations/{id}/events Api\TerminationCaseController@events
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{id}/open-requests/detect Api\TerminationCaseController@detectConflicts
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{id}/reject Api\TerminationCaseController@reject
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{id}/start-clearance Api\TerminationCaseController@startClearance
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/terminations/{id}/submit Api\TerminationCaseController@submit
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/transfer-requests .... Api\TransferRequestController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/transfer-requests .... Api\TransferRequestController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/transfer-requests/{id} Api\TransferRequestController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/transfer-requests/{id}/approve Api\TransferRequestController@approve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/transfer-requests/{id}/cancel Api\TransferRequestController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/transfer-requests/{id}/execute Api\TransferRequestController@execute
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/transfer-requests/{id}/reject Api\TransferRequestController@reject
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/transfer-requests/{id}/submit Api\TransferRequestController@submit
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/users/{user}/roles .......... Api\UserRoleController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/users/{user}/roles .......... Api\UserRoleController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company}/users/{user}/roles/{role} . Api\UserRoleController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/work-schedules .......... Api\WorkScheduleController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/work-schedules .......... Api\WorkScheduleController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  GET|HEAD        api/companies/{company}/work-schedules/{workSchedule} Api\WorkScheduleController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  PATCH           api/companies/{company}/work-schedules/{workSchedule} Api\WorkScheduleController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  DELETE          api/companies/{company}/work-schedules/{workSchedule} Api\WorkScheduleController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/workflow-instances/{workflowInstance}/approve Api\WorkflowInstanceController@approve
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/workflow-instances/{workflowInstance}/cancel Api\WorkflowInstanceController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/workflow-instances/{workflowInstance}/reject Api\WorkflowInstanceController@reject
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/workflow-instances/{workflowInstance}/resolve-approver Api\WorkflowInstanceController@resolveApprover
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/companies/{company}/workflow-instances/{workflowInstance}/return Api\WorkflowInstanceController@return
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveCompanyContext
+  POST            api/login ............................................... Api\AuthController@login
+                  ظçé Illuminate\Routing\Middleware\ThrottleRequests:10,1
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+  POST            api/logout ............................................. Api\AuthController@logout
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  GET|HEAD        api/permissions ............... permissions.index ظ║ Api\PermissionController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  POST            api/permissions ............... permissions.store ظ║ Api\PermissionController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  GET|HEAD        api/permissions/{permission} .... permissions.show ظ║ Api\PermissionController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  PUT|PATCH       api/permissions/{permission} permissions.update ظ║ Api\PermissionController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  DELETE          api/permissions/{permission} permissions.destroy ظ║ Api\PermissionController@destroy
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  POST            api/platform/companies .......... Api\Platform\CompanyProvisioningController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  GET|HEAD        api/platform/roles .............................. Api\RoleController@indexPlatform
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  POST            api/platform/roles .............................. Api\RoleController@storePlatform
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  POST            api/platform/users/{user}/roles ............. Api\UserRoleController@storePlatform
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  DELETE          api/platform/users/{user}/roles/{role} .... Api\UserRoleController@destroyPlatform
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+  POST            api/self-service/attachments .......... Api\SelfService\AttachmentController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.leave.request,self_service.financial_requests.request,self_service.services.request,self_service.attendance_corrections.manage
+  GET|HEAD        api/self-service/attachments/{attachment}/download Api\SelfService\AttachmentController@download
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.leave.request,self_service.financial_requests.request,self_service.services.request,self_service.attendance_corrections.manage
+  GET|HEAD        api/self-service/attendance .... Api\SelfService\AttendanceController@dailyResults
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.attendance.view
+  GET|HEAD        api/self-service/attendance-corrections Api\SelfService\AttendanceController@corrections
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.attendance_corrections.manage
+  POST            api/self-service/attendance-corrections Api\SelfService\AttendanceController@storeCorrection
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.attendance_corrections.manage
+  GET|HEAD        api/self-service/contracts .......... Api\SelfService\DocumentController@contracts
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.documents.view
+  GET|HEAD        api/self-service/documents .......... Api\SelfService\DocumentController@documents
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.documents.view
+  GET|HEAD        api/self-service/documents/{document} Api\SelfService\DocumentController@showDocument
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.documents.view
+  GET|HEAD        api/self-service/financial-request-types Api\SelfService\FinancialRequestController@types
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.financial_requests.view
+  GET|HEAD        api/self-service/financial-requests Api\SelfService\FinancialRequestController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.financial_requests.view
+  POST            api/self-service/financial-requests Api\SelfService\FinancialRequestController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.financial_requests.request
+  GET|HEAD        api/self-service/financial-requests/{financialRequest} Api\SelfService\FinancialRequestController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.financial_requests.view
+  POST            api/self-service/financial-requests/{financialRequest}/cancel Api\SelfService\FinancialRequestController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.financial_requests.request
+  POST            api/self-service/financial-requests/{financialRequest}/submit Api\SelfService\FinancialRequestController@submit
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.financial_requests.request
+  GET|HEAD        api/self-service/leave-balances ......... Api\SelfService\LeaveController@balances
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.leave.view
+  GET|HEAD        api/self-service/leave-requests ............ Api\SelfService\LeaveController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.leave.view
+  POST            api/self-service/leave-requests ............ Api\SelfService\LeaveController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.leave.request
+  GET|HEAD        api/self-service/leave-requests/{leaveRequest} Api\SelfService\LeaveController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.leave.view
+  POST            api/self-service/leave-requests/{leaveRequest}/cancel Api\SelfService\LeaveController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.leave.request
+  GET|HEAD        api/self-service/leave-types ............... Api\SelfService\LeaveController@types
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.leave.view
+  GET|HEAD        api/self-service/liabilities Api\SelfService\FinancialRequestController@liabilities
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.financial_requests.view
+  GET|HEAD        api/self-service/notifications ...... Api\SelfService\NotificationController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.notifications.view
+  POST            api/self-service/notifications/read-all Api\SelfService\NotificationController@markAllRead
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.notifications.view
+  GET|HEAD        api/self-service/notifications/unread-count Api\SelfService\NotificationController@unreadCount
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.notifications.view
+  POST            api/self-service/notifications/{notification}/read Api\SelfService\NotificationController@markRead
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.notifications.view
+  GET|HEAD        api/self-service/organization-history Api\SelfService\ProfileController@organizationHistory
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.profile.view
+  GET|HEAD        api/self-service/overtime-assignments Api\SelfService\OvertimeController@assignments
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.overtime.view
+  GET|HEAD        api/self-service/overtime-results ..... Api\SelfService\OvertimeController@results
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.overtime.view
+  GET|HEAD        api/self-service/payslips ................ Api\SelfService\PayslipController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.payslips.view
+  GET|HEAD        api/self-service/payslips/{record} ........ Api\SelfService\PayslipController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.payslips.view
+  GET|HEAD        api/self-service/profile .................. Api\SelfService\ProfileController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.profile.view
+  GET|HEAD        api/self-service/service-requests . Api\SelfService\ServiceRequestController@index
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.services.request
+  POST            api/self-service/service-requests . Api\SelfService\ServiceRequestController@store
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.services.request
+  GET|HEAD        api/self-service/service-requests/{serviceRequest} Api\SelfService\ServiceRequestController@show
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.services.request
+  PATCH           api/self-service/service-requests/{serviceRequest} Api\SelfService\ServiceRequestController@update
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.services.request
+  POST            api/self-service/service-requests/{serviceRequest}/cancel Api\SelfService\ServiceRequestController@cancel
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.services.request
+  POST            api/self-service/service-requests/{serviceRequest}/submit Api\SelfService\ServiceRequestController@submit
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.services.request
+  GET|HEAD        api/self-service/services ....... Api\SelfService\ServiceRequestController@catalog
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.services.request
+  GET|HEAD        api/self-service/team/attendance ....... Api\SelfService\TeamController@attendance
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.team.view
+  GET|HEAD        api/self-service/team/employees ......... Api\SelfService\TeamController@employees
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.team.view
+  GET|HEAD        api/self-service/team/leave-requests Api\SelfService\TeamController@leaveRequests
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.team.view
+  POST            api/self-service/team/leave-requests/{leaveRequest}/approve Api\SelfService\TeamController@approveLeave
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.team.leave_decide
+  POST            api/self-service/team/leave-requests/{leaveRequest}/reject Api\SelfService\TeamController@rejectLeave
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.team.leave_decide
+  GET|HEAD        api/self-service/team/overtime-assignments Api\SelfService\TeamController@overtimeAssignments
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+                  ظçé App\Http\Middleware\ResolveSelfServiceContext
+                  ظçé App\Http\Middleware\RequireSelfServicePermission:self_service.team.view
+  GET|HEAD        api/user ....................................................... routes/api.php:54
+                  ظçé Illuminate\Auth\Middleware\Authenticate:sanctum
+                  ظçé Illuminate\Routing\Middleware\SubstituteBindings
+                  ظçé App\Http\Middleware\EnsureUserIsActive
+                  ظçé App\Http\Middleware\ResolveRequestContext
+
+                                                                                Showing [356] routes
